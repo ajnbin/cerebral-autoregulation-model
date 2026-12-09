@@ -1,0 +1,18 @@
+INFO:        Initial point of search.
+INFO:          autoregulation gain G = 1.5.
+INFO:          basal value Can = 0.15.
+INFO:          time const tau = 20.
+INFO:          elastance coeff ke = 0.11.
+INFO:        Simulations = 1.
+INFO:        Pass = 0.
+INFO:        Payoff = -1.2426509865270212.
+INFO:        ---------------------------------.
+INFO:        Maximum payoff found at:.
+INFO:         *autoregulation gain G = 0.53137.
+INFO:         *basal value Can = 0.0793225.
+INFO:         *time const tau = 4.29721.
+INFO:         *elastance coeff ke = 0.223529.
+INFO:        Simulations = 326.
+INFO:        Pass = 3.
+INFO:        Payoff = -0.57576020111121617.
+INFO:        ---------------------------------.
